@@ -1,3 +1,3 @@
-module github.com/malcolmston/datefns
+module goported.com/datefns
 
 go 1.24.7
